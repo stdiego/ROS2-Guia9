@@ -1,0 +1,24 @@
+# ---------------------------------------------------------------------------
+#  Límites de seguridad del puente AN5 (los ajusta el DOCENTE, no el estudiante)
+#  Unidades: mm y grados. Marco de referencia: base_link (base del robot).
+#  IMPORTANTE: mide la mesa y los obstáculos reales y ajusta la caja antes de
+#  la primera práctica. Verifícala en RViz (cubo verde transparente).
+# ---------------------------------------------------------------------------
+an5_puente:
+  ros__parameters:
+    velocidad_max_pct: 20.0        # tope para cualquier comando (% del controlador)
+    velocidad_defecto_pct: 10.0    # si el comando no indica velocidad
+    max_salto_articular_deg: 90.0  # cambio máximo de una articulación por comando
+    herramienta_z_mm: 100.0        # largo de la herramienta montada después de la brida (0 = sin herramienta)
+    timeout_estado_s: 1.0          # sin estado reciente del robot no se mueve
+    rechazar_si_en_movimiento: true
+    detener_al_salir: true         # Ctrl+C en el puente envía StopMotion()
+
+    # Caja de trabajo de la herramienta [min, max] en mm
+    caja_x_mm: [-600.0, 600.0]
+    caja_y_mm: [-600.0, 600.0]
+    caja_z_mm: [100.0, 900.0]
+
+    # Límites articulares (más estrechos que los mecánicos del FR5)
+    limite_min_deg: [-170.0, -260.0, -155.0, -260.0, -170.0, -170.0]
+    limite_max_deg: [ 170.0,   80.0,  155.0,   80.0,  170.0,  170.0]

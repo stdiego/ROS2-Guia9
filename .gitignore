@@ -1,0 +1,16 @@
+# Artefactos de compilación ROS 2 / colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Cachés de Python y pytest
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Temporales del editor / sistema
+.DS_Store
+*.swp
+*.swo
+*~

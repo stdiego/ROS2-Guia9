@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>an5_bringup</name>
+  <version>1.0.0</version>
+  <description>Arranque del AN5 real: driver fr_ros2 + puente seguro + robot_state_publisher + RViz.</description>
+  <maintainer email="curso.an5@example.org">Curso AN5 - Universidad del Cauca</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>fr_ros2</exec_depend>
+  <exec_depend>an5_bridge</exec_depend>
+  <exec_depend>an5_description</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
